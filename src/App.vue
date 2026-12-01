@@ -9,7 +9,7 @@ import publications from './publications.js'
       <h1>Peter Donovan</h1>
       <img :src="portrait" alt="Portrait of Peter Donovan" width="938" height="937">
       <div>
-        <p>I am an undergraduate at UC Berkeley, and I currently work with <a href="https://gireejar.github.io/">Prof. Gireeja Ranade</a> on automated formal proof synthesis with applications in education and technical communication. The driving educational application is currently the <a href="https://leantutor.org/">LeanTutor</a> project.</p>
+        <p>I am an undergraduate at UC Berkeley. I work with <a href="https://gireejar.github.io/">Prof. Gireeja Ranade</a> on automated formal proof synthesis with applications in education and technical communication. The driving educational application is the <a href="https://leantutor.org/">LeanTutor</a> project.</p>
         <p>Prior to this, I worked on real-time task scheduling, primarily as part of the development of the <a href="https://www.lf-lang.org/community/">Lingua Franca</a> coordination language. For details about my recent industry experience in robotics (simulation, perception), see <a href="https://www.linkedin.com/in/peter-donovan-a41aa0166/">LinkedIn</a>.</p>
         <a href="mailto:peterdonovan@berkeley.edu">peterdonovan@berkeley.edu</a>
       </div>
@@ -17,7 +17,7 @@ import publications from './publications.js'
 
     <section class="projects" aria-labelledby="current-projects">
       <h2 id="current-projects">Current Projects</h2>
-      <p><a href="https://petervdonovan.github.io/10-2-26-presentation/docs/">linalg-checker</a> — Lightweight checking for undergraduate-level finite-dimensional linear algebra.</p>
+      <p><a href="https://petervdonovan.github.io/10-2-26-presentation/docs/">linalg-checker</a> — Lightweight checking for undergraduate-level finite-dimensional linear algebra. This includes a <a href="https://petervdonovan.github.io/smt-based-proof-search-presentation/#/1">SAT-based proof search backend</a>.</p>
     </section>
 
     <section aria-labelledby="publications">
